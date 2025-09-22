@@ -1,0 +1,47 @@
+// prisma/schema.prisma
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model KategoriTernak {
+  id        Int           @id @default(autoincrement())
+  kode      String        @unique
+  nama      String
+  subcats   SubKategori[]
+}
+
+model SubKategori {
+  id           Int            @id @default(autoincrement())
+  kategoriId   Int
+  kode         String
+  nama         String
+  KategoriTernak KategoriTernak @relation(fields: [kategoriId], references: [id])
+  @@unique([kategoriId, kode])
+}
+
+model FEEnteric {
+  id             Int    @id @default(autoincrement())
+  subKategoriKode String
+  nilaiCH4       Float
+  satuan         String?
+}
+
+model FEManure {
+  id             Int    @id @default(autoincrement())
+  subKategoriKode String
+  ch4            Float
+  n2o            Float
+  satuan         String?
+}
+
+model FaktorKonversi {
+  id      Int     @id @default(autoincrement())
+  nama    String
+  nilai   Float
+  satuan  String?
+}

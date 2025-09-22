@@ -1,0 +1,27 @@
+[
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Weaning",
+    "Population_Head": 773082
+  },
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Yearling",
+    "Population_Head": 1051651
+  },
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Adult Male",
+    "Population_Head": 405686
+  },
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Adult Female",
+    "Population_Head": 1763305
+  },
+  {
+    "Production_System": "Intensive",
+    "Animal_Category": "Imported Cattle",
+    "Population_Head": 318606
+  }
+]

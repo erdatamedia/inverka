@@ -1,0 +1,32 @@
+[
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Weaning",
+    "LW": 95.72,
+    "Mature_Weight_kg": 154.33,
+    "ADG": 0.16,
+    "Milk_kg_day": 0,
+    "DMD_percent": 53.98,
+    "CP_percent_diet": 9.07,
+    "Ash_percent_diet": 9.0,
+    "Fat_Content_Milk_percent": 0,
+    "Work_Hours_day": 0,
+    "Prop_Cows_Pregnant_percent": 0,
+    "Ym_input": 6.5
+  },
+  {
+    "Production_System": "Intensive",
+    "Animal_Category": "Imported Cattle",
+    "LW": 331.54,
+    "Mature_Weight_kg": 477.0,
+    "ADG": 1.21,
+    "Milk_kg_day": 0,
+    "DMD_percent": 79.96,
+    "CP_percent_diet": 14.0,
+    "Ash_percent_diet": 10.0,
+    "Fat_Content_Milk_percent": 0,
+    "Work_Hours_day": 0,
+    "Prop_Cows_Pregnant_percent": 0,
+    "Ym_input": 4.0
+  }
+]

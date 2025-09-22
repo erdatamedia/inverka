@@ -1,0 +1,28 @@
+[
+  {
+    "Production_System": "Intensive",
+    "Animal_Category": "Beef Cattle_Weaning",
+    "Lagoon": 0,
+    "Liquid/Slurry": 65,
+    "Solid_Storage": 0,
+    "Dry_Lot": 0,
+    "Pasture/Range/Paddock": 0,
+    "Daily_Spread": 10,
+    "Composting": 20,
+    "Burned_for_fuel": 0,
+    "Biogas": 5
+  },
+  {
+    "Production_System": "Extensive",
+    "Animal_Category": "Beef Cattle_Adult Female",
+    "Lagoon": 0,
+    "Liquid/Slurry": 0,
+    "Solid_Storage": 0,
+    "Dry_Lot": 0,
+    "Pasture/Range/Paddock": 100,
+    "Daily_Spread": 0,
+    "Composting": 0,
+    "Burned_for_fuel": 0,
+    "Biogas": 0
+  }
+]
